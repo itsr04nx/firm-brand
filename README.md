@@ -29,9 +29,12 @@ Canonical source-of-truth repository for standardized **bold gradient squircle +
    This runs border flood-fill alpha cutout (preserving white inner glyphs), removes white fringes, trims & centers onto a square transparent canvas, exports all formats, regenerates `manifest.json` & `index.html`, and syncs to `https://ui.rohan.run.place/brand/`.
 3. Commit your changes to `firm-brand`.
 
-## Completed Services (10 / 25)
+## Completed Services (25 / 25)
 
-`myai`, `repo`, `docs`, `db`, `incidents`, `jobs`, `ui`, `internal`, `ai-gateway`, `paperclip`
+All 25 standardized services built and live:
 
-Remaining 15 slugs queued for next Nano Banana batch:
-`opencode`, `opencode-host`, `openhands`, `auth`, `user`, `goto`, `firewall`, `myapps`, `browser`, `mail`, `mailpit`, `koel`, `status`, `metrics`, `cockpit`
+- **Core Webapps:** `myai`, `repo`, `docs`, `db`, `incidents`, `jobs`, `ui`, `internal`
+- **AI & Agents:** `ai-gateway`, `paperclip`, `opencode`, `opencode-host`, `openhands`
+- **Identity & Access:** `auth`, `user`, `goto`, `firewall`
+- **Workspace & Mail:** `myapps`, `browser`, `mail`, `mailpit`, `koel`
+- **Infra & Monitoring:** `status`, `metrics`, `cockpit`

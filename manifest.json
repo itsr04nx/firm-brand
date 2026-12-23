@@ -1,7 +1,7 @@
 {
   "schema": "firm-brand/v1",
   "base_url": "https://ui.rohan.run.place/brand",
-  "count": 10,
+  "count": 25,
   "services": {
     "myai": {
       "slug": "myai",
@@ -212,6 +212,321 @@
         "raw": "https://ui.rohan.run.place/brand/raw/paperclip.jpg"
       },
       "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/paperclip/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/paperclip/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/paperclip/apple-touch-icon.png\">"
+    },
+    "opencode": {
+      "slug": "opencode",
+      "name": "OpenCode Web IDE",
+      "domain": "opencode.rohan.run.place",
+      "category": "AI & Agents",
+      "colors": "#18181B \u2192 #3B82F6",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/opencode/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/opencode/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/opencode/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/opencode/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/opencode/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/opencode/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/opencode/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/opencode/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/opencode/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/opencode/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/opencode.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/opencode/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/opencode/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/opencode/apple-touch-icon.png\">"
+    },
+    "opencode-host": {
+      "slug": "opencode-host",
+      "name": "OpenCode Host (A1)",
+      "domain": "opencode-host.rohan.run.place",
+      "category": "AI & Agents",
+      "colors": "#18181B \u2192 #10B981",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/opencode-host/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/opencode-host/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/opencode-host/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/opencode-host/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/opencode-host/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/opencode-host/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/opencode-host/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/opencode-host/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/opencode-host/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/opencode-host/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/opencode-host.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/opencode-host/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/opencode-host/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/opencode-host/apple-touch-icon.png\">"
+    },
+    "openhands": {
+      "slug": "openhands",
+      "name": "OpenHands",
+      "domain": "openhands.rohan.run.place",
+      "category": "AI & Agents",
+      "colors": "#EA580C \u2192 #FBBF24",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/openhands/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/openhands/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/openhands/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/openhands/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/openhands/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/openhands/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/openhands/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/openhands/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/openhands/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/openhands/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/openhands.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/openhands/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/openhands/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/openhands/apple-touch-icon.png\">"
+    },
+    "auth": {
+      "slug": "auth",
+      "name": "Authelia SSO",
+      "domain": "auth.rohan.run.place",
+      "category": "Identity & Access",
+      "colors": "#312E81 \u2192 #3B82F6",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/auth/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/auth/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/auth/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/auth/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/auth/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/auth/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/auth/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/auth/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/auth/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/auth/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/auth.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/auth/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/auth/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/auth/apple-touch-icon.png\">"
+    },
+    "user": {
+      "slug": "user",
+      "name": "LLDAP Directory",
+      "domain": "user.rohan.run.place",
+      "category": "Identity & Access",
+      "colors": "#0F766E \u2192 #2DD4BF",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/user/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/user/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/user/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/user/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/user/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/user/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/user/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/user/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/user/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/user/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/user.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/user/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/user/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/user/apple-touch-icon.png\">"
+    },
+    "goto": {
+      "slug": "goto",
+      "name": "DNS & Gotos",
+      "domain": "goto.rohan.run.place",
+      "category": "Identity & Access",
+      "colors": "#0369A1 \u2192 #38BDF8",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/goto/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/goto/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/goto/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/goto/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/goto/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/goto/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/goto/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/goto/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/goto/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/goto/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/goto.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/goto/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/goto/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/goto/apple-touch-icon.png\">"
+    },
+    "firewall": {
+      "slug": "firewall",
+      "name": "AdGuard / Firewall",
+      "domain": "firewall.rohan.run.place",
+      "category": "Identity & Access",
+      "colors": "#15803D \u2192 #4ADE80",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/firewall/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/firewall/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/firewall/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/firewall/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/firewall/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/firewall/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/firewall/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/firewall/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/firewall/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/firewall/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/firewall.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/firewall/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/firewall/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/firewall/apple-touch-icon.png\">"
+    },
+    "myapps": {
+      "slug": "myapps",
+      "name": "MyApps Workspaces",
+      "domain": "myapps.rohan.run.place",
+      "category": "Workspace & Mail",
+      "colors": "#1D4ED8 \u2192 #8B5CF6",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/myapps/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/myapps/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/myapps/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/myapps/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/myapps/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/myapps/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/myapps/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/myapps/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/myapps/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/myapps/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/myapps.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/myapps/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/myapps/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/myapps/apple-touch-icon.png\">"
+    },
+    "browser": {
+      "slug": "browser",
+      "name": "Cloud Browser",
+      "domain": "browser.rohan.run.place",
+      "category": "Workspace & Mail",
+      "colors": "#0284C7 \u2192 #4F46E5",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/browser/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/browser/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/browser/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/browser/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/browser/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/browser/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/browser/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/browser/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/browser/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/browser/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/browser.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/browser/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/browser/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/browser/apple-touch-icon.png\">"
+    },
+    "mail": {
+      "slug": "mail",
+      "name": "SnappyMail Webmail",
+      "domain": "mail.rohan.run.place",
+      "category": "Workspace & Mail",
+      "colors": "#1D4ED8 \u2192 #6366F1",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/mail/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/mail/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/mail/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/mail/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/mail/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/mail/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/mail/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/mail/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/mail/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/mail/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/mail.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/mail/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/mail/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/mail/apple-touch-icon.png\">"
+    },
+    "mailpit": {
+      "slug": "mailpit",
+      "name": "Mailpit Testing",
+      "domain": "mailpit.rohan.run.place",
+      "category": "Workspace & Mail",
+      "colors": "#B45309 \u2192 #FBBF24",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/mailpit/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/mailpit/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/mailpit/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/mailpit/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/mailpit/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/mailpit/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/mailpit/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/mailpit/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/mailpit/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/mailpit/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/mailpit.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/mailpit/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/mailpit/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/mailpit/apple-touch-icon.png\">"
+    },
+    "koel": {
+      "slug": "koel",
+      "name": "Koel Music",
+      "domain": "koel.rohan.run.place",
+      "category": "Workspace & Mail",
+      "colors": "#BE123C \u2192 #9333EA",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/koel/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/koel/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/koel/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/koel/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/koel/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/koel/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/koel/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/koel/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/koel/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/koel/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/koel.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/koel/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/koel/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/koel/apple-touch-icon.png\">"
+    },
+    "status": {
+      "slug": "status",
+      "name": "Uptime Kuma / Status",
+      "domain": "status.rohan.run.place",
+      "category": "Infra & Monitoring",
+      "colors": "#15803D \u2192 #22C55E",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/status/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/status/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/status/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/status/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/status/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/status/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/status/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/status/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/status/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/status/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/status.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/status/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/status/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/status/apple-touch-icon.png\">"
+    },
+    "metrics": {
+      "slug": "metrics",
+      "name": "Cluster Metrics (Netdata)",
+      "domain": "metrics.rohan.run.place",
+      "category": "Infra & Monitoring",
+      "colors": "#0891B2 \u2192 #10B981",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/metrics/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/metrics/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/metrics/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/metrics/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/metrics/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/metrics/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/metrics/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/metrics/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/metrics/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/metrics/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/metrics.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/metrics/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/metrics/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/metrics/apple-touch-icon.png\">"
+    },
+    "cockpit": {
+      "slug": "cockpit",
+      "name": "Cockpit Linux Admin",
+      "domain": "cockpit.rohan.run.place",
+      "category": "Infra & Monitoring",
+      "colors": "#1E293B \u2192 #3B82F6",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/cockpit/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/cockpit/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/cockpit/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/cockpit/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/cockpit/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/cockpit/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/cockpit/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/cockpit/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/cockpit/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/cockpit/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/cockpit.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/cockpit/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/cockpit/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/cockpit/apple-touch-icon.png\">"
     }
   },
   "items": [
@@ -424,6 +739,321 @@
         "raw": "https://ui.rohan.run.place/brand/raw/paperclip.jpg"
       },
       "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/paperclip/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/paperclip/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/paperclip/apple-touch-icon.png\">"
+    },
+    {
+      "slug": "opencode",
+      "name": "OpenCode Web IDE",
+      "domain": "opencode.rohan.run.place",
+      "category": "AI & Agents",
+      "colors": "#18181B \u2192 #3B82F6",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/opencode/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/opencode/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/opencode/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/opencode/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/opencode/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/opencode/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/opencode/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/opencode/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/opencode/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/opencode/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/opencode.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/opencode/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/opencode/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/opencode/apple-touch-icon.png\">"
+    },
+    {
+      "slug": "opencode-host",
+      "name": "OpenCode Host (A1)",
+      "domain": "opencode-host.rohan.run.place",
+      "category": "AI & Agents",
+      "colors": "#18181B \u2192 #10B981",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/opencode-host/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/opencode-host/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/opencode-host/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/opencode-host/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/opencode-host/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/opencode-host/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/opencode-host/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/opencode-host/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/opencode-host/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/opencode-host/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/opencode-host.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/opencode-host/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/opencode-host/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/opencode-host/apple-touch-icon.png\">"
+    },
+    {
+      "slug": "openhands",
+      "name": "OpenHands",
+      "domain": "openhands.rohan.run.place",
+      "category": "AI & Agents",
+      "colors": "#EA580C \u2192 #FBBF24",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/openhands/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/openhands/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/openhands/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/openhands/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/openhands/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/openhands/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/openhands/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/openhands/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/openhands/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/openhands/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/openhands.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/openhands/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/openhands/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/openhands/apple-touch-icon.png\">"
+    },
+    {
+      "slug": "auth",
+      "name": "Authelia SSO",
+      "domain": "auth.rohan.run.place",
+      "category": "Identity & Access",
+      "colors": "#312E81 \u2192 #3B82F6",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/auth/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/auth/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/auth/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/auth/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/auth/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/auth/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/auth/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/auth/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/auth/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/auth/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/auth.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/auth/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/auth/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/auth/apple-touch-icon.png\">"
+    },
+    {
+      "slug": "user",
+      "name": "LLDAP Directory",
+      "domain": "user.rohan.run.place",
+      "category": "Identity & Access",
+      "colors": "#0F766E \u2192 #2DD4BF",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/user/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/user/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/user/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/user/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/user/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/user/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/user/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/user/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/user/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/user/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/user.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/user/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/user/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/user/apple-touch-icon.png\">"
+    },
+    {
+      "slug": "goto",
+      "name": "DNS & Gotos",
+      "domain": "goto.rohan.run.place",
+      "category": "Identity & Access",
+      "colors": "#0369A1 \u2192 #38BDF8",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/goto/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/goto/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/goto/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/goto/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/goto/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/goto/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/goto/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/goto/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/goto/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/goto/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/goto.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/goto/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/goto/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/goto/apple-touch-icon.png\">"
+    },
+    {
+      "slug": "firewall",
+      "name": "AdGuard / Firewall",
+      "domain": "firewall.rohan.run.place",
+      "category": "Identity & Access",
+      "colors": "#15803D \u2192 #4ADE80",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/firewall/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/firewall/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/firewall/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/firewall/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/firewall/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/firewall/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/firewall/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/firewall/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/firewall/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/firewall/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/firewall.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/firewall/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/firewall/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/firewall/apple-touch-icon.png\">"
+    },
+    {
+      "slug": "myapps",
+      "name": "MyApps Workspaces",
+      "domain": "myapps.rohan.run.place",
+      "category": "Workspace & Mail",
+      "colors": "#1D4ED8 \u2192 #8B5CF6",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/myapps/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/myapps/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/myapps/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/myapps/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/myapps/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/myapps/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/myapps/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/myapps/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/myapps/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/myapps/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/myapps.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/myapps/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/myapps/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/myapps/apple-touch-icon.png\">"
+    },
+    {
+      "slug": "browser",
+      "name": "Cloud Browser",
+      "domain": "browser.rohan.run.place",
+      "category": "Workspace & Mail",
+      "colors": "#0284C7 \u2192 #4F46E5",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/browser/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/browser/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/browser/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/browser/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/browser/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/browser/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/browser/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/browser/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/browser/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/browser/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/browser.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/browser/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/browser/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/browser/apple-touch-icon.png\">"
+    },
+    {
+      "slug": "mail",
+      "name": "SnappyMail Webmail",
+      "domain": "mail.rohan.run.place",
+      "category": "Workspace & Mail",
+      "colors": "#1D4ED8 \u2192 #6366F1",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/mail/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/mail/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/mail/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/mail/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/mail/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/mail/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/mail/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/mail/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/mail/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/mail/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/mail.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/mail/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/mail/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/mail/apple-touch-icon.png\">"
+    },
+    {
+      "slug": "mailpit",
+      "name": "Mailpit Testing",
+      "domain": "mailpit.rohan.run.place",
+      "category": "Workspace & Mail",
+      "colors": "#B45309 \u2192 #FBBF24",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/mailpit/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/mailpit/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/mailpit/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/mailpit/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/mailpit/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/mailpit/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/mailpit/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/mailpit/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/mailpit/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/mailpit/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/mailpit.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/mailpit/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/mailpit/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/mailpit/apple-touch-icon.png\">"
+    },
+    {
+      "slug": "koel",
+      "name": "Koel Music",
+      "domain": "koel.rohan.run.place",
+      "category": "Workspace & Mail",
+      "colors": "#BE123C \u2192 #9333EA",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/koel/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/koel/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/koel/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/koel/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/koel/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/koel/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/koel/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/koel/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/koel/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/koel/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/koel.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/koel/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/koel/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/koel/apple-touch-icon.png\">"
+    },
+    {
+      "slug": "status",
+      "name": "Uptime Kuma / Status",
+      "domain": "status.rohan.run.place",
+      "category": "Infra & Monitoring",
+      "colors": "#15803D \u2192 #22C55E",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/status/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/status/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/status/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/status/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/status/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/status/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/status/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/status/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/status/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/status/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/status.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/status/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/status/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/status/apple-touch-icon.png\">"
+    },
+    {
+      "slug": "metrics",
+      "name": "Cluster Metrics (Netdata)",
+      "domain": "metrics.rohan.run.place",
+      "category": "Infra & Monitoring",
+      "colors": "#0891B2 \u2192 #10B981",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/metrics/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/metrics/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/metrics/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/metrics/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/metrics/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/metrics/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/metrics/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/metrics/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/metrics/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/metrics/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/metrics.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/metrics/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/metrics/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/metrics/apple-touch-icon.png\">"
+    },
+    {
+      "slug": "cockpit",
+      "name": "Cockpit Linux Admin",
+      "domain": "cockpit.rohan.run.place",
+      "category": "Infra & Monitoring",
+      "colors": "#1E293B \u2192 #3B82F6",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/cockpit/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/cockpit/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/cockpit/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/cockpit/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/cockpit/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/cockpit/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/cockpit/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/cockpit/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/cockpit/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/cockpit/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/cockpit.png"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/cockpit/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/cockpit/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/cockpit/apple-touch-icon.png\">"
     }
   ]
 }
