@@ -1,0 +1,429 @@
+{
+  "schema": "firm-brand/v1",
+  "base_url": "https://ui.rohan.run.place/brand",
+  "count": 10,
+  "services": {
+    "myai": {
+      "slug": "myai",
+      "name": "MyAI (Copilot)",
+      "domain": "myai.rohan.run.place",
+      "category": "Core Webapps",
+      "colors": "#1D4ED8 \u2192 #0EA5E9",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/myai/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/myai/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/myai/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/myai/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/myai/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/myai/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/myai/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/myai/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/myai/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/myai/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/myai.jpg"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/myai/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/myai/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/myai/apple-touch-icon.png\">"
+    },
+    "repo": {
+      "slug": "repo",
+      "name": "Repo Explorer",
+      "domain": "repo.rohan.run.place",
+      "category": "Core Webapps",
+      "colors": "#4338CA \u2192 #6366F1",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/repo/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/repo/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/repo/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/repo/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/repo/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/repo/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/repo/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/repo/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/repo/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/repo/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/repo.jpg"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/repo/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/repo/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/repo/apple-touch-icon.png\">"
+    },
+    "docs": {
+      "slug": "docs",
+      "name": "a1-brain / Firm Docs",
+      "domain": "internal.rohan.run.place/docs",
+      "category": "Core Webapps",
+      "colors": "#0E7490 \u2192 #06B6D4",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/docs/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/docs/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/docs/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/docs/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/docs/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/docs/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/docs/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/docs/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/docs/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/docs/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/docs.jpg"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/docs/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/docs/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/docs/apple-touch-icon.png\">"
+    },
+    "db": {
+      "slug": "db",
+      "name": "Firm DB Explorer",
+      "domain": "db.rohan.run.place",
+      "category": "Core Webapps",
+      "colors": "#1E40AF \u2192 #3B82F6",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/db/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/db/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/db/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/db/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/db/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/db/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/db/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/db/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/db/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/db/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/db.jpg"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/db/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/db/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/db/apple-touch-icon.png\">"
+    },
+    "incidents": {
+      "slug": "incidents",
+      "name": "Incident Viewer",
+      "domain": "incidents.rohan.run.place",
+      "category": "Core Webapps",
+      "colors": "#B91C1C \u2192 #EF4444",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/incidents/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/incidents/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/incidents/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/incidents/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/incidents/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/incidents/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/incidents/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/incidents/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/incidents/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/incidents/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/incidents.jpg"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/incidents/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/incidents/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/incidents/apple-touch-icon.png\">"
+    },
+    "jobs": {
+      "slug": "jobs",
+      "name": "Jobs & Scheduler",
+      "domain": "jobs.rohan.run.place",
+      "category": "Core Webapps",
+      "colors": "#047857 \u2192 #10B981",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/jobs/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/jobs/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/jobs/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/jobs/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/jobs/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/jobs/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/jobs/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/jobs/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/jobs/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/jobs/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/jobs.jpg"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/jobs/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/jobs/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/jobs/apple-touch-icon.png\">"
+    },
+    "ui": {
+      "slug": "ui",
+      "name": "RunUI Design System",
+      "domain": "ui.rohan.run.place",
+      "category": "Core Webapps",
+      "colors": "#2563EB \u2192 #7C3AED",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/ui/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/ui/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/ui/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/ui/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/ui/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/ui/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/ui/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/ui/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/ui/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/ui/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/ui.jpg"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/ui/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/ui/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/ui/apple-touch-icon.png\">"
+    },
+    "internal": {
+      "slug": "internal",
+      "name": "Internal Homelab Hub",
+      "domain": "internal.rohan.run.place",
+      "category": "Core Webapps",
+      "colors": "#1D4ED8 \u2192 #4F46E5",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/internal/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/internal/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/internal/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/internal/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/internal/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/internal/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/internal/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/internal/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/internal/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/internal/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/internal.jpg"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/internal/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/internal/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/internal/apple-touch-icon.png\">"
+    },
+    "ai-gateway": {
+      "slug": "ai-gateway",
+      "name": "Firm AI Gateway",
+      "domain": "ai.rohan.run.place",
+      "category": "AI & Agents",
+      "colors": "#4338CA \u2192 #06B6D4",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/ai-gateway/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/ai-gateway/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/ai-gateway/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/ai-gateway/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/ai-gateway/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/ai-gateway/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/ai-gateway/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/ai-gateway/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/ai-gateway/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/ai-gateway/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/ai-gateway.jpg"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/ai-gateway/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/ai-gateway/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/ai-gateway/apple-touch-icon.png\">"
+    },
+    "paperclip": {
+      "slug": "paperclip",
+      "name": "Paperclip Agents",
+      "domain": "paperclip.rohan.run.place",
+      "category": "AI & Agents",
+      "colors": "#C2410C \u2192 #F59E0B",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/paperclip/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/paperclip/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/paperclip/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/paperclip/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/paperclip/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/paperclip/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/paperclip/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/paperclip/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/paperclip/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/paperclip/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/paperclip.jpg"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/paperclip/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/paperclip/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/paperclip/apple-touch-icon.png\">"
+    }
+  },
+  "items": [
+    {
+      "slug": "myai",
+      "name": "MyAI (Copilot)",
+      "domain": "myai.rohan.run.place",
+      "category": "Core Webapps",
+      "colors": "#1D4ED8 \u2192 #0EA5E9",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/myai/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/myai/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/myai/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/myai/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/myai/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/myai/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/myai/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/myai/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/myai/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/myai/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/myai.jpg"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/myai/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/myai/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/myai/apple-touch-icon.png\">"
+    },
+    {
+      "slug": "repo",
+      "name": "Repo Explorer",
+      "domain": "repo.rohan.run.place",
+      "category": "Core Webapps",
+      "colors": "#4338CA \u2192 #6366F1",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/repo/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/repo/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/repo/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/repo/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/repo/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/repo/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/repo/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/repo/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/repo/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/repo/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/repo.jpg"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/repo/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/repo/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/repo/apple-touch-icon.png\">"
+    },
+    {
+      "slug": "docs",
+      "name": "a1-brain / Firm Docs",
+      "domain": "internal.rohan.run.place/docs",
+      "category": "Core Webapps",
+      "colors": "#0E7490 \u2192 #06B6D4",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/docs/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/docs/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/docs/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/docs/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/docs/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/docs/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/docs/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/docs/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/docs/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/docs/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/docs.jpg"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/docs/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/docs/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/docs/apple-touch-icon.png\">"
+    },
+    {
+      "slug": "db",
+      "name": "Firm DB Explorer",
+      "domain": "db.rohan.run.place",
+      "category": "Core Webapps",
+      "colors": "#1E40AF \u2192 #3B82F6",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/db/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/db/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/db/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/db/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/db/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/db/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/db/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/db/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/db/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/db/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/db.jpg"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/db/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/db/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/db/apple-touch-icon.png\">"
+    },
+    {
+      "slug": "incidents",
+      "name": "Incident Viewer",
+      "domain": "incidents.rohan.run.place",
+      "category": "Core Webapps",
+      "colors": "#B91C1C \u2192 #EF4444",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/incidents/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/incidents/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/incidents/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/incidents/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/incidents/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/incidents/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/incidents/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/incidents/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/incidents/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/incidents/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/incidents.jpg"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/incidents/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/incidents/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/incidents/apple-touch-icon.png\">"
+    },
+    {
+      "slug": "jobs",
+      "name": "Jobs & Scheduler",
+      "domain": "jobs.rohan.run.place",
+      "category": "Core Webapps",
+      "colors": "#047857 \u2192 #10B981",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/jobs/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/jobs/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/jobs/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/jobs/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/jobs/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/jobs/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/jobs/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/jobs/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/jobs/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/jobs/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/jobs.jpg"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/jobs/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/jobs/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/jobs/apple-touch-icon.png\">"
+    },
+    {
+      "slug": "ui",
+      "name": "RunUI Design System",
+      "domain": "ui.rohan.run.place",
+      "category": "Core Webapps",
+      "colors": "#2563EB \u2192 #7C3AED",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/ui/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/ui/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/ui/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/ui/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/ui/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/ui/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/ui/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/ui/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/ui/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/ui/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/ui.jpg"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/ui/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/ui/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/ui/apple-touch-icon.png\">"
+    },
+    {
+      "slug": "internal",
+      "name": "Internal Homelab Hub",
+      "domain": "internal.rohan.run.place",
+      "category": "Core Webapps",
+      "colors": "#1D4ED8 \u2192 #4F46E5",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/internal/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/internal/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/internal/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/internal/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/internal/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/internal/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/internal/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/internal/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/internal/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/internal/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/internal.jpg"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/internal/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/internal/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/internal/apple-touch-icon.png\">"
+    },
+    {
+      "slug": "ai-gateway",
+      "name": "Firm AI Gateway",
+      "domain": "ai.rohan.run.place",
+      "category": "AI & Agents",
+      "colors": "#4338CA \u2192 #06B6D4",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/ai-gateway/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/ai-gateway/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/ai-gateway/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/ai-gateway/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/ai-gateway/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/ai-gateway/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/ai-gateway/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/ai-gateway/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/ai-gateway/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/ai-gateway/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/ai-gateway.jpg"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/ai-gateway/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/ai-gateway/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/ai-gateway/apple-touch-icon.png\">"
+    },
+    {
+      "slug": "paperclip",
+      "name": "Paperclip Agents",
+      "domain": "paperclip.rohan.run.place",
+      "category": "AI & Agents",
+      "colors": "#C2410C \u2192 #F59E0B",
+      "formats": {
+        "png_512": "https://ui.rohan.run.place/brand/assets/paperclip/icon.png",
+        "webp_512": "https://ui.rohan.run.place/brand/assets/paperclip/icon.webp",
+        "png_256": "https://ui.rohan.run.place/brand/assets/paperclip/icon-256.png",
+        "icon_192": "https://ui.rohan.run.place/brand/assets/paperclip/icon-192.png",
+        "apple_touch_icon": "https://ui.rohan.run.place/brand/assets/paperclip/apple-touch-icon.png",
+        "png_128": "https://ui.rohan.run.place/brand/assets/paperclip/icon-128.png",
+        "favicon_64": "https://ui.rohan.run.place/brand/assets/paperclip/favicon-64.png",
+        "favicon_32": "https://ui.rohan.run.place/brand/assets/paperclip/favicon-32.png",
+        "favicon_16": "https://ui.rohan.run.place/brand/assets/paperclip/favicon-16.png",
+        "favicon_ico": "https://ui.rohan.run.place/brand/assets/paperclip/favicon.ico",
+        "raw": "https://ui.rohan.run.place/brand/raw/paperclip.jpg"
+      },
+      "html_snippet": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://ui.rohan.run.place/brand/assets/paperclip/favicon-32.png\">\n<link rel=\"icon\" type=\"image/x-icon\" href=\"https://ui.rohan.run.place/brand/assets/paperclip/favicon.ico\">\n<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://ui.rohan.run.place/brand/assets/paperclip/apple-touch-icon.png\">"
+    }
+  ]
+}

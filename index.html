@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Firm Brand Assets &amp; Raw Icon API — rohan.run.place</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/ui/favicon-32.png">
+  <link rel="stylesheet" href="https://ui.rohan.run.place/run-ui.css?v=20261221_global">
+  <script>(function(){try{var c=document.cookie,s=c.indexOf("rui_theme=dark")!==-1?"dark":c.indexOf("rui_theme=light")!==-1?"light":localStorage.getItem("rui-theme"),t=(s==="dark"||s==="light")?s:"dark";document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+  <style>
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:var(--rui-bg,#050507); color:var(--rui-text,#f4f4f6); }
+    .wrap { max-width:1360px; margin:0 auto; padding:24px; }
+    .top { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; margin-bottom:18px; padding-bottom:14px; border-bottom:1px solid var(--rui-border,#22222c); }
+    h1 { margin:0; font-size:22px; }
+    .sub { font-size:13px; color:var(--rui-text-muted,#8a8a98); margin-top:4px; }
+    .bar { display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-bottom:16px; }
+    .search { height:36px; min-width:260px; padding:0 12px; border-radius:8px; border:1px solid var(--rui-border,#22222c); background:var(--rui-surface,#0c0c10); color:var(--rui-text,#f4f4f6); font-size:13px; outline:none; }
+    .btn { height:34px; padding:0 12px; border-radius:7px; border:1px solid var(--rui-border,#22222c); background:var(--rui-surface-subtle,#141419); color:var(--rui-text,#f4f4f6); font-size:12.5px; cursor:pointer; text-decoration:none; display:inline-flex; align-items:center; gap:6px; }
+    .btn:hover { background:var(--rui-surface-hover,#1b1b22); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:12px; }
+    .card { background:var(--rui-surface,#0c0c10); border:1px solid var(--rui-border,#22222c); border-radius:12px; padding:14px; display:flex; flex-direction:column; gap:7px; }
+    .card-top { display:flex; align-items:center; justify-content:space-between; }
+    .main-ico { border-radius:12px; }
+    .sizes { display:flex; align-items:flex-end; gap:10px; }
+    .sz { display:flex; flex-direction:column; align-items:center; gap:3px; font-size:10px; color:var(--rui-text-muted,#8a8a98); }
+    .card-title { font-size:14px; font-weight:600; }
+    .card-meta { font-size:11.5px; color:var(--rui-text-muted,#8a8a98); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+    .card-cat { font-size:11px; color:var(--rui-text-subtle,#6e7781); }
+    .card-actions { display:flex; flex-wrap:wrap; gap:5px; margin-top:4px; }
+    .chip { font-size:11px; padding:3px 7px; border-radius:6px; border:1px solid var(--rui-border,#22222c); background:var(--rui-surface-subtle,#141419); color:var(--rui-text,#f4f4f6); text-decoration:none; cursor:pointer; }
+    .chip:hover { border-color:var(--rui-primary,#3b82f6); color:var(--rui-primary,#3b82f6); }
+    .mono { font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace; }
+    .toast { position:fixed; bottom:18px; right:18px; padding:8px 14px; border-radius:8px; background:#10b981; color:#050507; font-size:12.5px; font-weight:600; display:none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>Firm Brand Assets &amp; Icon CDN</h1>
+        <div class="sub">10 standardized squircle icons · transparent PNG/WEBP + multi-size favicon.ico + raw JSON API</div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <a class="btn" href="manifest.json" target="_blank">manifest.json</a>
+        <a class="btn" href="https://repo.rohan.run.place/repo/firm-brand" target="_blank">Git Repo ↗</a>
+        <button class="btn" id="themeBtn">Toggle Theme</button>
+      </div>
+    </div>
+    <div class="bar">
+      <input class="search" id="q" type="search" placeholder="Filter by slug, service, domain, category...">
+      <span class="sub mono">Raw base: https://ui.rohan.run.place/brand/assets/&lt;slug&gt;/icon.png | icon.webp | favicon.ico | favicon-32.png</span>
+    </div>
+    <div class="grid">
+        <div class="card" data-search="myai myai (copilot) myai.rohan.run.place core webapps">
+          <div class="card-top">
+            <img class="main-ico" src="assets/myai/icon-128.png" width="56" height="56" alt="MyAI (Copilot)">
+            <div class="sizes">
+              <div class="sz"><img src="assets/myai/favicon-32.png" width="32" height="32" alt=""><span>32</span></div>
+              <div class="sz"><img src="assets/myai/favicon-16.png" width="16" height="16" alt=""><span>16</span></div>
+            </div>
+          </div>
+          <div class="card-title">MyAI (Copilot)</div>
+          <div class="card-meta mono">myai · myai.rohan.run.place</div>
+          <div class="card-cat">Core Webapps · <span class="mono">#1D4ED8 → #0EA5E9</span></div>
+          <div class="card-actions">
+            <a class="chip" href="assets/myai/icon.png" target="_blank">PNG</a>
+            <a class="chip" href="assets/myai/icon.webp" target="_blank">WEBP</a>
+            <a class="chip" href="assets/myai/favicon.ico" target="_blank">ICO</a>
+            <button class="chip copy" data-copy="https://ui.rohan.run.place/brand/assets/myai/icon.png">Copy URL</button>
+            <button class="chip copy" data-copy='<link rel="icon" type="image/png" sizes="32x32" href="https://ui.rohan.run.place/brand/assets/myai/favicon-32.png"> <link rel="icon" type="image/x-icon" href="https://ui.rohan.run.place/brand/assets/myai/favicon.ico"> <link rel="apple-touch-icon" sizes="180x180" href="https://ui.rohan.run.place/brand/assets/myai/apple-touch-icon.png">'>&lt;link&gt;</button>
+          </div>
+        </div>
+        <div class="card" data-search="repo repo explorer repo.rohan.run.place core webapps">
+          <div class="card-top">
+            <img class="main-ico" src="assets/repo/icon-128.png" width="56" height="56" alt="Repo Explorer">
+            <div class="sizes">
+              <div class="sz"><img src="assets/repo/favicon-32.png" width="32" height="32" alt=""><span>32</span></div>
+              <div class="sz"><img src="assets/repo/favicon-16.png" width="16" height="16" alt=""><span>16</span></div>
+            </div>
+          </div>
+          <div class="card-title">Repo Explorer</div>
+          <div class="card-meta mono">repo · repo.rohan.run.place</div>
+          <div class="card-cat">Core Webapps · <span class="mono">#4338CA → #6366F1</span></div>
+          <div class="card-actions">
+            <a class="chip" href="assets/repo/icon.png" target="_blank">PNG</a>
+            <a class="chip" href="assets/repo/icon.webp" target="_blank">WEBP</a>
+            <a class="chip" href="assets/repo/favicon.ico" target="_blank">ICO</a>
+            <button class="chip copy" data-copy="https://ui.rohan.run.place/brand/assets/repo/icon.png">Copy URL</button>
+            <button class="chip copy" data-copy='<link rel="icon" type="image/png" sizes="32x32" href="https://ui.rohan.run.place/brand/assets/repo/favicon-32.png"> <link rel="icon" type="image/x-icon" href="https://ui.rohan.run.place/brand/assets/repo/favicon.ico"> <link rel="apple-touch-icon" sizes="180x180" href="https://ui.rohan.run.place/brand/assets/repo/apple-touch-icon.png">'>&lt;link&gt;</button>
+          </div>
+        </div>
+        <div class="card" data-search="docs a1-brain / firm docs internal.rohan.run.place/docs core webapps">
+          <div class="card-top">
+            <img class="main-ico" src="assets/docs/icon-128.png" width="56" height="56" alt="a1-brain / Firm Docs">
+            <div class="sizes">
+              <div class="sz"><img src="assets/docs/favicon-32.png" width="32" height="32" alt=""><span>32</span></div>
+              <div class="sz"><img src="assets/docs/favicon-16.png" width="16" height="16" alt=""><span>16</span></div>
+            </div>
+          </div>
+          <div class="card-title">a1-brain / Firm Docs</div>
+          <div class="card-meta mono">docs · internal.rohan.run.place/docs</div>
+          <div class="card-cat">Core Webapps · <span class="mono">#0E7490 → #06B6D4</span></div>
+          <div class="card-actions">
+            <a class="chip" href="assets/docs/icon.png" target="_blank">PNG</a>
+            <a class="chip" href="assets/docs/icon.webp" target="_blank">WEBP</a>
+            <a class="chip" href="assets/docs/favicon.ico" target="_blank">ICO</a>
+            <button class="chip copy" data-copy="https://ui.rohan.run.place/brand/assets/docs/icon.png">Copy URL</button>
+            <button class="chip copy" data-copy='<link rel="icon" type="image/png" sizes="32x32" href="https://ui.rohan.run.place/brand/assets/docs/favicon-32.png"> <link rel="icon" type="image/x-icon" href="https://ui.rohan.run.place/brand/assets/docs/favicon.ico"> <link rel="apple-touch-icon" sizes="180x180" href="https://ui.rohan.run.place/brand/assets/docs/apple-touch-icon.png">'>&lt;link&gt;</button>
+          </div>
+        </div>
+        <div class="card" data-search="db firm db explorer db.rohan.run.place core webapps">
+          <div class="card-top">
+            <img class="main-ico" src="assets/db/icon-128.png" width="56" height="56" alt="Firm DB Explorer">
+            <div class="sizes">
+              <div class="sz"><img src="assets/db/favicon-32.png" width="32" height="32" alt=""><span>32</span></div>
+              <div class="sz"><img src="assets/db/favicon-16.png" width="16" height="16" alt=""><span>16</span></div>
+            </div>
+          </div>
+          <div class="card-title">Firm DB Explorer</div>
+          <div class="card-meta mono">db · db.rohan.run.place</div>
+          <div class="card-cat">Core Webapps · <span class="mono">#1E40AF → #3B82F6</span></div>
+          <div class="card-actions">
+            <a class="chip" href="assets/db/icon.png" target="_blank">PNG</a>
+            <a class="chip" href="assets/db/icon.webp" target="_blank">WEBP</a>
+            <a class="chip" href="assets/db/favicon.ico" target="_blank">ICO</a>
+            <button class="chip copy" data-copy="https://ui.rohan.run.place/brand/assets/db/icon.png">Copy URL</button>
+            <button class="chip copy" data-copy='<link rel="icon" type="image/png" sizes="32x32" href="https://ui.rohan.run.place/brand/assets/db/favicon-32.png"> <link rel="icon" type="image/x-icon" href="https://ui.rohan.run.place/brand/assets/db/favicon.ico"> <link rel="apple-touch-icon" sizes="180x180" href="https://ui.rohan.run.place/brand/assets/db/apple-touch-icon.png">'>&lt;link&gt;</button>
+          </div>
+        </div>
+        <div class="card" data-search="incidents incident viewer incidents.rohan.run.place core webapps">
+          <div class="card-top">
+            <img class="main-ico" src="assets/incidents/icon-128.png" width="56" height="56" alt="Incident Viewer">
+            <div class="sizes">
+              <div class="sz"><img src="assets/incidents/favicon-32.png" width="32" height="32" alt=""><span>32</span></div>
+              <div class="sz"><img src="assets/incidents/favicon-16.png" width="16" height="16" alt=""><span>16</span></div>
+            </div>
+          </div>
+          <div class="card-title">Incident Viewer</div>
+          <div class="card-meta mono">incidents · incidents.rohan.run.place</div>
+          <div class="card-cat">Core Webapps · <span class="mono">#B91C1C → #EF4444</span></div>
+          <div class="card-actions">
+            <a class="chip" href="assets/incidents/icon.png" target="_blank">PNG</a>
+            <a class="chip" href="assets/incidents/icon.webp" target="_blank">WEBP</a>
+            <a class="chip" href="assets/incidents/favicon.ico" target="_blank">ICO</a>
+            <button class="chip copy" data-copy="https://ui.rohan.run.place/brand/assets/incidents/icon.png">Copy URL</button>
+            <button class="chip copy" data-copy='<link rel="icon" type="image/png" sizes="32x32" href="https://ui.rohan.run.place/brand/assets/incidents/favicon-32.png"> <link rel="icon" type="image/x-icon" href="https://ui.rohan.run.place/brand/assets/incidents/favicon.ico"> <link rel="apple-touch-icon" sizes="180x180" href="https://ui.rohan.run.place/brand/assets/incidents/apple-touch-icon.png">'>&lt;link&gt;</button>
+          </div>
+        </div>
+        <div class="card" data-search="jobs jobs & scheduler jobs.rohan.run.place core webapps">
+          <div class="card-top">
+            <img class="main-ico" src="assets/jobs/icon-128.png" width="56" height="56" alt="Jobs & Scheduler">
+            <div class="sizes">
+              <div class="sz"><img src="assets/jobs/favicon-32.png" width="32" height="32" alt=""><span>32</span></div>
+              <div class="sz"><img src="assets/jobs/favicon-16.png" width="16" height="16" alt=""><span>16</span></div>
+            </div>
+          </div>
+          <div class="card-title">Jobs & Scheduler</div>
+          <div class="card-meta mono">jobs · jobs.rohan.run.place</div>
+          <div class="card-cat">Core Webapps · <span class="mono">#047857 → #10B981</span></div>
+          <div class="card-actions">
+            <a class="chip" href="assets/jobs/icon.png" target="_blank">PNG</a>
+            <a class="chip" href="assets/jobs/icon.webp" target="_blank">WEBP</a>
+            <a class="chip" href="assets/jobs/favicon.ico" target="_blank">ICO</a>
+            <button class="chip copy" data-copy="https://ui.rohan.run.place/brand/assets/jobs/icon.png">Copy URL</button>
+            <button class="chip copy" data-copy='<link rel="icon" type="image/png" sizes="32x32" href="https://ui.rohan.run.place/brand/assets/jobs/favicon-32.png"> <link rel="icon" type="image/x-icon" href="https://ui.rohan.run.place/brand/assets/jobs/favicon.ico"> <link rel="apple-touch-icon" sizes="180x180" href="https://ui.rohan.run.place/brand/assets/jobs/apple-touch-icon.png">'>&lt;link&gt;</button>
+          </div>
+        </div>
+        <div class="card" data-search="ui runui design system ui.rohan.run.place core webapps">
+          <div class="card-top">
+            <img class="main-ico" src="assets/ui/icon-128.png" width="56" height="56" alt="RunUI Design System">
+            <div class="sizes">
+              <div class="sz"><img src="assets/ui/favicon-32.png" width="32" height="32" alt=""><span>32</span></div>
+              <div class="sz"><img src="assets/ui/favicon-16.png" width="16" height="16" alt=""><span>16</span></div>
+            </div>
+          </div>
+          <div class="card-title">RunUI Design System</div>
+          <div class="card-meta mono">ui · ui.rohan.run.place</div>
+          <div class="card-cat">Core Webapps · <span class="mono">#2563EB → #7C3AED</span></div>
+          <div class="card-actions">
+            <a class="chip" href="assets/ui/icon.png" target="_blank">PNG</a>
+            <a class="chip" href="assets/ui/icon.webp" target="_blank">WEBP</a>
+            <a class="chip" href="assets/ui/favicon.ico" target="_blank">ICO</a>
+            <button class="chip copy" data-copy="https://ui.rohan.run.place/brand/assets/ui/icon.png">Copy URL</button>
+            <button class="chip copy" data-copy='<link rel="icon" type="image/png" sizes="32x32" href="https://ui.rohan.run.place/brand/assets/ui/favicon-32.png"> <link rel="icon" type="image/x-icon" href="https://ui.rohan.run.place/brand/assets/ui/favicon.ico"> <link rel="apple-touch-icon" sizes="180x180" href="https://ui.rohan.run.place/brand/assets/ui/apple-touch-icon.png">'>&lt;link&gt;</button>
+          </div>
+        </div>
+        <div class="card" data-search="internal internal homelab hub internal.rohan.run.place core webapps">
+          <div class="card-top">
+            <img class="main-ico" src="assets/internal/icon-128.png" width="56" height="56" alt="Internal Homelab Hub">
+            <div class="sizes">
+              <div class="sz"><img src="assets/internal/favicon-32.png" width="32" height="32" alt=""><span>32</span></div>
+              <div class="sz"><img src="assets/internal/favicon-16.png" width="16" height="16" alt=""><span>16</span></div>
+            </div>
+          </div>
+          <div class="card-title">Internal Homelab Hub</div>
+          <div class="card-meta mono">internal · internal.rohan.run.place</div>
+          <div class="card-cat">Core Webapps · <span class="mono">#1D4ED8 → #4F46E5</span></div>
+          <div class="card-actions">
+            <a class="chip" href="assets/internal/icon.png" target="_blank">PNG</a>
+            <a class="chip" href="assets/internal/icon.webp" target="_blank">WEBP</a>
+            <a class="chip" href="assets/internal/favicon.ico" target="_blank">ICO</a>
+            <button class="chip copy" data-copy="https://ui.rohan.run.place/brand/assets/internal/icon.png">Copy URL</button>
+            <button class="chip copy" data-copy='<link rel="icon" type="image/png" sizes="32x32" href="https://ui.rohan.run.place/brand/assets/internal/favicon-32.png"> <link rel="icon" type="image/x-icon" href="https://ui.rohan.run.place/brand/assets/internal/favicon.ico"> <link rel="apple-touch-icon" sizes="180x180" href="https://ui.rohan.run.place/brand/assets/internal/apple-touch-icon.png">'>&lt;link&gt;</button>
+          </div>
+        </div>
+        <div class="card" data-search="ai-gateway firm ai gateway ai.rohan.run.place ai & agents">
+          <div class="card-top">
+            <img class="main-ico" src="assets/ai-gateway/icon-128.png" width="56" height="56" alt="Firm AI Gateway">
+            <div class="sizes">
+              <div class="sz"><img src="assets/ai-gateway/favicon-32.png" width="32" height="32" alt=""><span>32</span></div>
+              <div class="sz"><img src="assets/ai-gateway/favicon-16.png" width="16" height="16" alt=""><span>16</span></div>
+            </div>
+          </div>
+          <div class="card-title">Firm AI Gateway</div>
+          <div class="card-meta mono">ai-gateway · ai.rohan.run.place</div>
+          <div class="card-cat">AI & Agents · <span class="mono">#4338CA → #06B6D4</span></div>
+          <div class="card-actions">
+            <a class="chip" href="assets/ai-gateway/icon.png" target="_blank">PNG</a>
+            <a class="chip" href="assets/ai-gateway/icon.webp" target="_blank">WEBP</a>
+            <a class="chip" href="assets/ai-gateway/favicon.ico" target="_blank">ICO</a>
+            <button class="chip copy" data-copy="https://ui.rohan.run.place/brand/assets/ai-gateway/icon.png">Copy URL</button>
+            <button class="chip copy" data-copy='<link rel="icon" type="image/png" sizes="32x32" href="https://ui.rohan.run.place/brand/assets/ai-gateway/favicon-32.png"> <link rel="icon" type="image/x-icon" href="https://ui.rohan.run.place/brand/assets/ai-gateway/favicon.ico"> <link rel="apple-touch-icon" sizes="180x180" href="https://ui.rohan.run.place/brand/assets/ai-gateway/apple-touch-icon.png">'>&lt;link&gt;</button>
+          </div>
+        </div>
+        <div class="card" data-search="paperclip paperclip agents paperclip.rohan.run.place ai & agents">
+          <div class="card-top">
+            <img class="main-ico" src="assets/paperclip/icon-128.png" width="56" height="56" alt="Paperclip Agents">
+            <div class="sizes">
+              <div class="sz"><img src="assets/paperclip/favicon-32.png" width="32" height="32" alt=""><span>32</span></div>
+              <div class="sz"><img src="assets/paperclip/favicon-16.png" width="16" height="16" alt=""><span>16</span></div>
+            </div>
+          </div>
+          <div class="card-title">Paperclip Agents</div>
+          <div class="card-meta mono">paperclip · paperclip.rohan.run.place</div>
+          <div class="card-cat">AI & Agents · <span class="mono">#C2410C → #F59E0B</span></div>
+          <div class="card-actions">
+            <a class="chip" href="assets/paperclip/icon.png" target="_blank">PNG</a>
+            <a class="chip" href="assets/paperclip/icon.webp" target="_blank">WEBP</a>
+            <a class="chip" href="assets/paperclip/favicon.ico" target="_blank">ICO</a>
+            <button class="chip copy" data-copy="https://ui.rohan.run.place/brand/assets/paperclip/icon.png">Copy URL</button>
+            <button class="chip copy" data-copy='<link rel="icon" type="image/png" sizes="32x32" href="https://ui.rohan.run.place/brand/assets/paperclip/favicon-32.png"> <link rel="icon" type="image/x-icon" href="https://ui.rohan.run.place/brand/assets/paperclip/favicon.ico"> <link rel="apple-touch-icon" sizes="180x180" href="https://ui.rohan.run.place/brand/assets/paperclip/apple-touch-icon.png">'>&lt;link&gt;</button>
+          </div>
+        </div></div>
+  </div>
+  <div class="toast" id="toast">Copied!</div>
+  <script>
+    const q = document.getElementById("q");
+    q.addEventListener("input", () => {
+      const v = q.value.trim().toLowerCase();
+      document.querySelectorAll(".card").forEach(c => {
+        c.style.display = !v || c.dataset.search.includes(v) ? "" : "none";
+      });
+    });
+    document.getElementById("themeBtn").addEventListener("click", () => {
+      const cur = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", cur);
+      localStorage.setItem("rui-theme", cur);
+      document.cookie = "rui_theme=" + cur + "; Path=/; Max-Age=31536000; SameSite=Lax; Domain=.rohan.run.place";
+    });
+    const toast = document.getElementById("toast");
+    document.addEventListener("click", async (e) => {
+      const b = e.target.closest(".copy");
+      if (!b) return;
+      try { await navigator.clipboard.writeText(b.dataset.copy); } catch (_) {}
+      toast.style.display = "block";
+      setTimeout(() => toast.style.display = "none", 1200);
+    });
+  </script>
+</body>
+</html>
